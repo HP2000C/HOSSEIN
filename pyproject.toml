@@ -15,7 +15,7 @@ authors = [
 
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: LPGL License",
+    "License :: OSI Approved :: LGPL License",
     "Operating System :: OS Independent"
 ]
 
