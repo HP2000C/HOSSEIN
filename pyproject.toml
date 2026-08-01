@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "HOSSEIN"
+version = "1.0.0"
+description = "A tiny Python package that opens Hossein P. website"
+readme = "README.md"
+requires-python = ">=3.7"
+license = { file = "LICENSE" }
+authors = [
+    { name = "Hossein P.", email = "Hossein.P.2013.1391@gmail.com" }
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: LPGL License",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://HP2000C.GitHub.io"
+Repository = "https://GitHub.com/HP2000C/HOSSEIN"
