@@ -1,12 +1,14 @@
-name: Test HOSSEIN
+name: Publish HOSSEIN
 
 on:
-  push:
-    branches:
-      - main
+  release:
+    types: [created]
+
+permissions:
+  id-token: write
 
 jobs:
-  test:
+  publish:
     runs-on: ubuntu-latest
 
     steps:
@@ -18,6 +20,13 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Test import
+      - name: Install build tools
         run: |
-          python -c "import HOSSEIN"
+          python -m pip install --upgrade build
+
+      - name: Build package
+        run: |
+          python -m build
+
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
